@@ -41,8 +41,7 @@ body {
   --clr-fg: #bdbddd;
   --clr-fg-alt: #cdcdff;
   --clr-primary: #90a0d9;
-  --shadow:
-    rgba(0, 0, 0, 0.16) 0px 10px 36px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+  --shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
 }
 
 ::-moz-selection {
@@ -86,6 +85,11 @@ ul {
 
 a {
   text-decoration: none;
+}
+
+.about__resume:focus-visible {
+  outline: 2px solid var(--clr-primary);
+  outline-offset: 4px;
 }
 
 button {
@@ -290,7 +294,7 @@ main {
   max-width: 1100px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(18em, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(18em, 100%), 1fr));
   grid-gap: 2em;
 }
 

@@ -9,6 +9,11 @@ const addThemeClass = (bodyClass, btnClass) => {
 
   btnTheme.classList.remove("fa-moon", "fa-sun");
   btnTheme.classList.add(btnClass);
+
+  btnTheme.setAttribute(
+    "aria-label",
+    bodyClass === "dark" ? "Switch to light mode" : "Switch to dark mode",
+  );
 };
 
 const getBodyTheme = localStorage.getItem("portfolio-theme") || "light";
@@ -36,10 +41,12 @@ const displayList = () => {
     btnHamburger.classList.remove("fa-bars");
     btnHamburger.classList.add("fa-times");
     navUl.classList.add("display-nav-list");
+    btnHamburger.setAttribute("aria-expanded", "true");
   } else {
     btnHamburger.classList.remove("fa-times");
     btnHamburger.classList.add("fa-bars");
     navUl.classList.remove("display-nav-list");
+    btnHamburger.setAttribute("aria-expanded", "false");
   }
 };
 
@@ -53,6 +60,7 @@ const closeNav = () => {
   navUl.classList.remove("display-nav-list");
   btnHamburger.classList.remove("fa-times");
   btnHamburger.classList.add("fa-bars");
+  btnHamburger.setAttribute("aria-expanded", "false");
 };
 
 navLinks.forEach((link) => {

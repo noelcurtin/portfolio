@@ -10,10 +10,7 @@
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
-    <script
-      src="https://kit.fontawesome.com/068a42f04c.js"
-      crossorigin="anonymous"
-    ></script>
+    <script src="https://kit.fontawesome.com/068a42f04c.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="css/styles.css" />
     <title>Noel Curtin</title>
   </head>
@@ -36,13 +33,14 @@
           </li>
         </ul>
 
-        <button type="button" aria-label="toggle theme" class="btn btn--icon">
+        <button type="button" aria-label="Switch to dark mode" class="btn btn--icon">
           <i aria-hidden="true" id="btn-theme" class="fas fa-moon"></i>
         </button>
 
         <button
           type="button"
           aria-label="toggle navigation"
+          aria-expanded="false"
           class="btn btn--icon nav__hamburger"
         >
           <i aria-hidden="true" class="fas fa-bars"></i>
@@ -56,20 +54,16 @@
         <h1>Hi, I'm <span class="about__name">Noel Curtin.</span></h1>
         <h2 class="about__role">A Front-End Developer.</h2>
         <p class="about__desc">
-          Specializing in JavaScript, HTML/CSS, and digital automation. Building
-          responsive interfaces and tools that improve workflows.
+          Specializing in JavaScript, HTML/CSS, and digital automation. Building responsive
+          interfaces and tools that improve workflows.
         </p>
 
         <div class="about__contact center">
-          <a href="assets/Noel_Curtin_Resume.pdf">
+          <a href="assets/Noel_Curtin_Resume.pdf" class="about__resume">
             <span class="btn btn--outline">Resume</span>
           </a>
 
-          <a
-            href="https://github.com/noelcurtin"
-            aria-label="github"
-            class="link link--icon"
-          >
+          <a href="https://github.com/noelcurtin" aria-label="github" class="link link--icon">
             <i aria-hidden="true" class="fab fa-github"></i>
           </a>
 
@@ -91,9 +85,8 @@
           <div class="project">
             <h3>Project 1</h3>
             <p class="project__description">
-              A responsive portfolio website built with HTML, CSS, and
-              JavaScript, featuring a responsive navigation menu, light/dark
-              theme switching, and mobile-friendly layouts.
+              A responsive portfolio website built with HTML, CSS, and JavaScript, featuring a
+              responsive navigation menu, light/dark theme switching, and mobile-friendly layouts.
             </p>
             <ul class="project__stack">
               <li class="project__stack-item">HTML</li>
@@ -102,18 +95,10 @@
               <li class="project__stack-item">Git</li>
             </ul>
 
-            <a
-              href="https://github.com"
-              aria-label="source code"
-              class="link link--icon"
-            >
+            <a href="https://github.com" aria-label="source code" class="link link--icon">
               <i aria-hidden="true" class="fab fa-github"></i>
             </a>
-            <a
-              href="https://example.com"
-              aria-label="live preview"
-              class="link link--icon"
-            >
+            <a href="https://example.com" aria-label="live preview" class="link link--icon">
               <i aria-hidden="true" class="fas fa-external-link-alt"></i>
             </a>
           </div>
@@ -121,8 +106,8 @@
           <div class="project">
             <h3>Project 2</h3>
             <p class="project__description">
-              A JavaScript application that retrieves and processes data from a
-              REST API, dynamically rendering results in the browser.
+              A JavaScript application that retrieves and processes data from a REST API,
+              dynamically rendering results in the browser.
             </p>
             <ul class="project__stack">
               <li class="project__stack-item">HTML</li>
@@ -130,18 +115,10 @@
               <li class="project__stack-item">JavaScript</li>
             </ul>
 
-            <a
-              href="https://github.com"
-              aria-label="source code"
-              class="link link--icon"
-            >
+            <a href="https://github.com" aria-label="source code" class="link link--icon">
               <i aria-hidden="true" class="fab fa-github"></i>
             </a>
-            <a
-              href="https://example.com"
-              aria-label="live preview"
-              class="link link--icon"
-            >
+            <a href="https://example.com" aria-label="live preview" class="link link--icon">
               <i aria-hidden="true" class="fas fa-external-link-alt"></i>
             </a>
           </div>
@@ -203,10 +180,7 @@
     </main>
 
     <footer class="footer">
-      <a
-        href="https://github.com/rjshkhr/cleanfolio-minimal"
-        class="link footer__link"
-      >
+      <a href="https://github.com/rjshkhr/cleanfolio-minimal" class="link footer__link">
         Based on Cleanfolio Minimal by Raj Shekhar
       </a>
     </footer>

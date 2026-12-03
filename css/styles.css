@@ -330,7 +330,15 @@ main {
 }
 
 .project .link--icon {
-  margin-left: 0.5em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  margin: 0 0.5em;
+  font-size: 0.95rem;
+}
+
+.project .link--icon i {
+  font-size: 1.1em;
 }
 
 .skills__list {

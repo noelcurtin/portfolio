@@ -429,3 +429,16 @@ main {
     display: none;
   }
 }
+
+/*================
+  privacy notice
+================*/
+
+.privacy__content p {
+  margin-top: 1em;
+}
+
+.privacy__content h2 {
+  font-size: 1.3rem;
+  margin-top: 2em;
+}
